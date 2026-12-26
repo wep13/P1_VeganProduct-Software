@@ -1,3 +1,6 @@
+> **Project of the Master in AI Development — Module “Python Programming”**<br>
+> Student: Michele Assirelli
+
 # BioMarket inventory management
 
 A simple command-line program, written in Python, to manage the inventory and sales of BioMarket s.a.s.
